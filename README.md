@@ -12,7 +12,7 @@ and rewrites the section below. Nobody has to touch anything.
 >
 > — Mark Twain
 
-_Last updated: (waiting for the first run)_
+_Last updated: 2026-11-30_
 <!-- QUOTE:END -->
 
 ## How it works
