@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Simplicity is the ultimate sophistication."
+> "Well done is better than well said."
 >
-> — Leonardo da Vinci
+> — Benjamin Franklin
 
-_Last updated: 2026-12-02_
+_Last updated: 2026-12-03_
 <!-- QUOTE:END -->
 
 ## How it works
