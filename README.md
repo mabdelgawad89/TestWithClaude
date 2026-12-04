@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Well done is better than well said."
+> "The best way to predict the future is to invent it."
 >
-> — Benjamin Franklin
+> — Alan Kay
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-04_
 <!-- QUOTE:END -->
 
 ## How it works
