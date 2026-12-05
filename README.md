@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "The best way to predict the future is to invent it."
+> "Quality is not an act, it is a habit."
 >
-> — Alan Kay
+> — Aristotle
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-05_
 <!-- QUOTE:END -->
 
 ## How it works
