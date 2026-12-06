@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Quality is not an act, it is a habit."
+> "Do what you can, with what you have, where you are."
 >
-> — Aristotle
+> — Theodore Roosevelt
 
-_Last updated: 2026-12-05_
+_Last updated: 2026-12-06_
 <!-- QUOTE:END -->
 
 ## How it works
