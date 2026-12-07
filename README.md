@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Do what you can, with what you have, where you are."
+> "Life is really simple, but we insist on making it complicated."
 >
-> — Theodore Roosevelt
+> — Confucius
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-07_
 <!-- QUOTE:END -->
 
 ## How it works
