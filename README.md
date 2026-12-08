@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Life is really simple, but we insist on making it complicated."
+> "Make it work, make it right, make it fast."
 >
-> — Confucius
+> — Kent Beck
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-08_
 <!-- QUOTE:END -->
 
 ## How it works
