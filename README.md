@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Make it work, make it right, make it fast."
+> "Small steps every day add up to big results."
 >
-> — Kent Beck
+> — Unknown
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-09_
 <!-- QUOTE:END -->
 
 ## How it works
