@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "Small steps every day add up to big results."
+> "The secret of getting ahead is getting started."
 >
-> — Unknown
+> — Mark Twain
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
 <!-- QUOTE:END -->
 
 ## How it works
