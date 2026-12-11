@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "The secret of getting ahead is getting started."
+> "It always seems impossible until it's done."
 >
-> — Mark Twain
+> — Nelson Mandela
 
-_Last updated: 2026-12-10_
+_Last updated: 2026-12-11_
 <!-- QUOTE:END -->
 
 ## How it works
