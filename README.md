@@ -8,11 +8,11 @@ and rewrites the section below. Nobody has to touch anything.
 ## Quote of the day
 
 <!-- QUOTE:START -->
-> "It always seems impossible until it's done."
+> "Simplicity is the ultimate sophistication."
 >
-> — Nelson Mandela
+> — Leonardo da Vinci
 
-_Last updated: 2026-12-11_
+_Last updated: 2026-12-12_
 <!-- QUOTE:END -->
 
 ## How it works
